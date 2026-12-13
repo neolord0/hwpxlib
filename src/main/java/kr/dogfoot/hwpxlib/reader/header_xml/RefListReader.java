@@ -78,6 +78,11 @@ public class RefListReader extends ElementReader {
                 refList.createTrackChangeAuthors();
                 trackChangeAuthors(refList.trackChangeAuthors(), name, attrs);
                 break;
+            default:
+                // 알 수 없는 차일드 엘리먼트는 내용과 함께 건너뛴다.
+                xmlFileReader().setCurrentElementReader(ElementReaderSort.UnknownElement);
+                xmlFileReader().startElement(name, attrs);
+                break;
         }
     }
 
