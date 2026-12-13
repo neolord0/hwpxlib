@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hh:head xmlns:hh="http://www.hancom.co.kr/hwpml/2011/head" version="1.7" secCnt="1">
+  <hh:refList>
+    <hh:tableStyleShapes itemCnt="1">
+      <hh:shapetype id="1" borderFill="1" />
+    </hh:tableStyleShapes>
+    <hh:tableStyles itemCnt="1">
+      <hh:styletype id="1" name="test" table="1" oddrow="1" evenrow="1" headerrow="1" endrow="1" oddcolumn="1" evencolumn="1" rightcolumn="1" leftcolumn="1" rightbottomcell="1" leftbottomcell="1" righttopcell="1" lefttopcell="1" />
+    </hh:tableStyles>
+    <hh:borderFills itemCnt="1">
+      <hh:borderFill id="1" />
+    </hh:borderFills>
+  </hh:refList>
+</hh:head>
